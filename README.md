@@ -2,10 +2,10 @@
 I'm a Computer Systems Engineer with a passion for building smart, creative, and efficient software solutions.
 
 💻 I enjoy working on:
-🌐 Front-end web development (HTML, CSS, JavaScript)
-🎮 Game development using Unity (2D/3D)
-⚙️ System-level programming and optimization
-🧠 I love learning new technologies, solving complex problems, and bringing ideas to life through code.
+🌐 Front-end web development (HTML, CSS, JavaScript)<br>
+🎮 Game development using Unity (2D/3D)<br>
+⚙️ System-level programming and optimization<br>
+🧠 I love learning new technologies, solving complex problems, and bringing ideas to life through code.<br>
 
 📌 Check out my repositories to see what I'm working on, from personal experiments to full-stack projects.
 
